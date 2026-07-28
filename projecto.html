@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MEGA VOLT | Materiais Elétricos e Mecânicos</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- ============ NAV SUPERIOR (E-COMMERCE STYLE) ============ -->
+  <nav class="nav-container">
+    <div class="nav-main">
+      <div class="logo">MEGA<span>VOLT</span></div>
+      
+      <!-- Barra de pesquisa vital para sites de vendas -->
+      <div class="search-bar">
+        <input type="text" placeholder="Buscar peças, motores, cabos, ferramentas...">
+        <button class="search-btn">🔍</button>
+      </div>
+
+      <div class="nav-actions">
+        <a href="#" class="nav-icon-link">
+          <span class="icon">🛒</span>
+          <span class="badge-cart">3</span>
+        </a>
+        <a href="#" class="btn-nav">Entrar</a>
+      </div>
+    </div>
+    
+    <!-- Categorias rápidas abaixo da busca -->
+    <div class="nav-categories">
+      <a href="#" class="active">Todos os Produtos</a>
+      <a href="#">Mecânica</a>
+      <a href="#">Elétrica</a>
+      <a href="#">Ferramentas</a>
+      <a href="#">Cabos e Fios</a>
+      <a href="#">Ofertas do Dia</a>
+    </div>
+  </nav>
+
+  <!-- ============ HERO BANNER (MAIS LIMPO E PROFISSONAL) ============ -->
+  <header class="hero-banner">
+    <div class="hero-content">
+      <div class="promo-badge">✦ DISTRIBUIDOR OFICIAL EM MOÇAMBIQUE</div>
+      <h1>Alta Tecnologia em Componentes <span>Mecânicos & Elétricos</span></h1>
+      <p>A maior plataforma de suprimentos industriais. Encontre peças originais com envio imediato e garantia total.</p>
+      <div class="btn-group">
+        <a href="#produtos" class="btn-primary">Explorar Catálogo</a>
+        <a href="#" class="btn-outline">Falar com Consultor</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ LAYOUT PRINCIPAL (FILTROS + PRODUTOS) ============ -->
+  <div class="main-container" id="produtos">
+    
+    <!-- BARRA LATERAL DE FILTROS -->
+    <aside class="filter-sidebar">
+      <div class="filter-section">
+        <h3>Categorias</h3>
+        <ul class="filter-list">
+          <li class="active">Todos os Materiais <span class="count">(1.420)</span></li>
+          <li>Motores Elétricos <span class="count">(120)</span></li>
+          <li>Automação Industrial <span class="count">(85)</span></li>
+          <li>Fiação e Conectores <span class="count">(430)</span></li>
+          <li>Ferramentas Pesadas <span class="count">(95)</span></li>
+        </ul>
+      </div>
+
+      <div class="filter-section">
+        <h3>Prazo de Entrega</h3>
+        <label class="filter-checkbox">
+          <input type="checkbox" checked> Emergência (Até 7 dias)
+        </label>
+        <label class="filter-checkbox">
+          <input type="checkbox"> Padrão Internacional (30 dias)
+        </label>
+      </div>
+
+      <!-- Caixa de Progresso de Conta/Crédito B2B -->
+      <div class="b2b-box">
+        <h4>Análise de Crédito Faturado</h4>
+        <div class="progress-bar-container">
+          <div class="progress-bar" style="width: 55%;"></div>
+        </div>
+        <p class="progress-text">55% Concluído (Limite Pré-Aprovado)</p>
+      </div>
+    </aside>
+
+    <!-- VITRINE DE PRODUTOS -->
+    <main class="products-feed">
+      <div class="feed-header">
+        <h2>Materiais em Destaque</h2>
+        <div class="sort-select">
+          <select>
+            <option>Mais Populares</option>
+            <option>Menor Preço</option>
+            <option>Maior Preço</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="product-grid">
+        <!-- Produto 1 -->
+        <div class="product-card">
+          <div class="product-badge delivery-fast">Entrega Rápida</div>
+          <div class="product-image">⚙️</div>
+          <div class="product-info">
+            <span class="product-category">Mecânica / Motores</span>
+            <h3 class="product-title">Motor Elétrico Trifásico 5HP Alta Rotação</h3>
+            <div class="product-rating">⭐⭐⭐⭐⭐ <span>(42)</span></div>
+            <div class="product-price-box">
+              <span class="price">24.500 MT</span>
+              <span class="old-price">28.000 MT</span>
+            </div>
+            <button class="btn-add-cart">Adicionar ao Carrinho</button>
+          </div>
+        </div>
+
+        <!-- Produto 2 -->
+        <div class="product-card">
+          <div class="product-badge delivery-import">Importação</div>
+          <div class="product-image">🔌</div>
+          <div class="product-info">
+            <span class="product-category">Elétrica / Cabos</span>
+            <h3 class="product-title">Cabo Cobre Isolado PVC 10mm² - Rolo 100m</h3>
+            <div class="product-rating">⭐⭐⭐⭐☆ <span>(19)</span></div>
+            <div class="product-price-box">
+              <span class="price">8.900 MT</span>
+            </div>
+            <button class="btn-add-cart">Adicionar ao Carrinho</button>
+          </div>
+        </div>
+
+        <!-- Produto 3 -->
+        <div class="product-card">
+          <div class="product-badge delivery-fast">Entrega Rápida</div>
+          <div class="product-image">🎛️</div>
+          <div class="product-info">
+            <span class="product-category">Automação</span>
+            <h3 class="product-title">Inversor de Frequência Vetorial CFW500</h3>
+            <div class="product-rating">⭐⭐⭐⭐⭐ <span>(8)</span></div>
+            <div class="product-price-box">
+              <span class="price">18.200 MT</span>
+            </div>
+            <button class="btn-add-cart">Adicionar ao Carrinho</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- SEÇÃO DE MÉTRICAS DA EMPRESA -->
+      <div class="trust-stats">
+        <div class="stat-item">
+          <span class="stat-num">10k+</span>
+          <span class="stat-label">Peças Catalogadas</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num">96%</span>
+          <span class="stat-label">Avaliações Positivas</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num">24/7</span>
+          <span class="stat-label">Suporte Técnico</span>
+        </div>
+      </div>
+    </main>
+
+  </div>
+
+  <!-- ============ FOOTER INTERNACIONAL ============ -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>MEGA VOLT</h3>
+        <p>Soluções completas em suprimentos mecânicos e elétricos para indústrias e profissionais de elite.</p>
+      </div>
+      <div>
+        <h4>Categorias</h4>
+        <ul>
+          <li><a href="#">Motores Industriais</a></li>
+          <li><a href="#">Condutores Elétricos</a></li>
+          <li><a href="#">Equipamentos de Proteção</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Institucional</h4>
+        <ul>
+          <li><a href="#">Sobre a Empresa</a></li>
+          <li><a href="#">Termos e Condições</a></li>
+          <li><a href="#">Políticas de Envio</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contacto & Suporte</h4>
+        <p>✉️ suporte@megavolt.co.mz</p>
+        <p>📍 Maputo, Moçambique</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 MEGA VOLT. Todos os direitos reservados. Feito com ❤ em Moçambique.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
